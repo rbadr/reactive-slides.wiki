@@ -8,5 +8,4 @@ Il se présente en 3 parties qui répondent aux questions suivantes :
 - Comment créer une présentation ?
 - Comment poser une question et utiliser les réponses ?
 
-----------
 
