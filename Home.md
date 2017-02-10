@@ -7,5 +7,6 @@ Il se présente en 3 parties qui répondent aux questions suivantes :
 - Comment installer et configurer le framework ?
 - Comment créer une présentation ?
 - Comment poser une question et utiliser les réponses ?
+
 ----------
 
