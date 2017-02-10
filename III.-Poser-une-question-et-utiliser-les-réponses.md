@@ -13,7 +13,7 @@ Pour configurer une nouvelle question, il faudra procéder à trois étapes.
 
 **1ère étape : Création de la vue de la question**
 
-Tout d'abord, il faut créer la vue de la question. C'est à dire, créer un fichier dans /examples/app/views/ dont le nom sera sous la forme "QuestionXView.scala", X étant le numéro de la question.
+Tout d'abord, il faut créer la vue de la question. C'est à dire, créer un fichier dans **/examples/app/views/** dont le nom sera sous la forme "QuestionXView.scala", X étant le numéro de la question.
 
 Le contenu de ce fichier doit ressembler à ça : 
 ```
